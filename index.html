@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Welcome Back</h1>
+    <p class="subtitle">Login with your email and password</p>
+
+    <form id="loginForm" novalidate>
+      <!-- Email -->
+      <div class="form-group">
+        <label for="loginEmail">Email</label>
+        <div class="input-wrap">
+          <input type="email" id="loginEmail" placeholder="example@gmail.com" />
+        </div>
+        <div class="msg error" id="loginEmailMsg"></div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="loginPassword">Password</label>
+        <div class="input-wrap">
+          <input type="password" id="loginPassword" placeholder="Enter your password" />
+          <button type="button" class="toggle-btn" data-toggle="loginPassword">Show</button>
+        </div>
+        <div class="msg error" id="loginPassMsg"></div>
+      </div>
+
+      <!-- Extra -->
+      <div class="row">
+        <div class="checkbox">
+          <input type="checkbox" id="rememberMe" />
+          <label for="rememberMe">Remember me</label>
+        </div>
+        <span style="font-size:12px; opacity:0.9;">(Demo project)</span>
+      </div>
+
+      <button type="submit" class="primary">Login</button>
+
+      <div class="msg success" id="loginSuccessMsg"></div>
+
+      <p class="footer">
+        Don’t have an account? <a href="signup.html">Create one</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

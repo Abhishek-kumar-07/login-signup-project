@@ -1,0 +1,158 @@
+/* ========== Base Reset ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ========== Background ========== */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  padding: 20px;
+}
+
+/* ========== Card / Container ========== */
+.container {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  color: #fff;
+}
+
+h1 {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.subtitle {
+  text-align: center;
+  opacity: 0.9;
+  margin-bottom: 22px;
+  font-size: 14px;
+}
+
+/* ========== Form ========== */
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.input-wrap {
+  position: relative;
+}
+
+input {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.15);
+  outline: none;
+  color: #fff;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+input:focus {
+  border-color: rgba(255, 255, 255, 0.7);
+}
+
+/* ========== Show/Hide Button ========== */
+.toggle-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+/* ========== Error/Success Messages ========== */
+.msg {
+  font-size: 12px;
+  margin-top: 6px;
+  min-height: 16px;
+}
+
+.error {
+  color: #ffd0d0;
+}
+
+.success {
+  color: #c7ffd5;
+}
+
+/* ========== Button ========== */
+button.primary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background: #ffffff;
+  color: #1d3b8b;
+  margin-top: 10px;
+  transition: transform 0.08s ease;
+}
+
+button.primary:active {
+  transform: scale(0.98);
+}
+
+/* ========== Footer links ========== */
+.footer {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.footer a {
+  color: #fff;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* ========== Small Row ========== */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox input {
+  width: auto;
+}

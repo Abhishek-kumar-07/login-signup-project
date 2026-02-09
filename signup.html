@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Create Account</h1>
+    <p class="subtitle">Signup with your details</p>
+
+    <form id="signupForm" novalidate>
+      <!-- Name -->
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <div class="input-wrap">
+          <input type="text" id="name" placeholder="Your name" />
+        </div>
+        <div class="msg error" id="nameMsg"></div>
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="signupEmail">Email</label>
+        <div class="input-wrap">
+          <input type="email" id="signupEmail" placeholder="example@gmail.com" />
+        </div>
+        <div class="msg error" id="signupEmailMsg"></div>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="signupPassword">Password</label>
+        <div class="input-wrap">
+          <input type="password" id="signupPassword" placeholder="Minimum 6 characters" />
+          <button type="button" class="toggle-btn" data-toggle="signupPassword">Show</button>
+        </div>
+        <div class="msg error" id="signupPassMsg"></div>
+      </div>
+
+      <!-- Confirm Password (extra field) -->
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password</label>
+        <div class="input-wrap">
+          <input type="password" id="confirmPassword" placeholder="Re-enter password" />
+          <button type="button" class="toggle-btn" data-toggle="confirmPassword">Show</button>
+        </div>
+        <div class="msg error" id="confirmPassMsg"></div>
+      </div>
+
+      <button type="submit" class="primary">Signup</button>
+
+      <div class="msg success" id="signupSuccessMsg"></div>
+
+      <p class="footer">
+        Already have an account? <a href="index.html">Login</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
